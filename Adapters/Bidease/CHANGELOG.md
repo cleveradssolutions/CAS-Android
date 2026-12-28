@@ -1,7 +1,12 @@
 ## Bidease Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:bidease:3.0.3.0")
+implementation("com.cleveradssolutions:bidease:3.0.5.0")
 ```
+
+### 3.0.5.0
+- Certified with Bidease - 3.0.5
+- Fixed No Fill error detection.
+- Removed redundant consumer ProGuard rules.
 
 ### 3.0.3.0
 - Certified with Bidease - 3.0.3

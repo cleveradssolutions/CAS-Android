@@ -1,5 +1,6 @@
 package com.cleveradssolutions.adapters
 
+import androidx.annotation.RestrictTo
 import com.cleveradssolutions.adapters.moloco.BuildConfig
 import com.cleveradssolutions.adapters.moloco.InitializationListener
 import com.cleveradssolutions.adapters.moloco.MolocoBannerAd
@@ -32,6 +33,7 @@ import com.moloco.sdk.publisher.RewardedInterstitialAdShowListener
 import com.moloco.sdk.publisher.init.MolocoInitParams
 import com.moloco.sdk.publisher.privacy.MolocoPrivacy
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class MolocoAdapter : MediationAdapterBase() {
     private var mediationInfo = MediationInfo("CAS")
 

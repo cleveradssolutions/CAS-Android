@@ -9,7 +9,7 @@ internal fun com.blueseasx.sdk.AdError.toCASError(): AdError =
     getCASErrorForBSCode(code, message)
 
 internal fun getCASErrorForBSCode(code: Int, message: String?): AdError =
-    if (code in 20003..20034)
+    if (code in 20005..20034)
         AdError(AdErrorCode.NO_FILL, "$message (c$code)")
     else when (code) {
         10000, // SDK failed to initialize due to missing appid
@@ -23,6 +23,10 @@ internal fun getCASErrorForBSCode(code: Int, message: String?): AdError =
         10004, // failed to generate token
         20001, // Load failed because sdk hasn't been initialized
             -> AdError(AdErrorCode.NOT_INITIALIZED, message)
+
+        20003,
+        20004,
+            -> AdError.NO_FILL
 
         20035 -> // Load failed because of coppa restriction
             AdError(AdErrorCode.REJECTED, message)

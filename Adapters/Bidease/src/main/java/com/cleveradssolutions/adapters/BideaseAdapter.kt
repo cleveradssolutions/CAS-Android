@@ -2,6 +2,7 @@ package com.cleveradssolutions.adapters
 
 import android.annotation.SuppressLint
 import androidx.annotation.MainThread
+import androidx.annotation.RestrictTo
 import com.bidease.mobile.BideaseMobile
 import com.bidease.mobile.ForegroundActivityTracker
 import com.bidease.mobile.InitFailure
@@ -35,6 +36,7 @@ import com.cleveradssolutions.sdk.AdFormat
 import com.cleversolutions.ads.AdError
 import com.cleversolutions.ads.android.CAS
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class BideaseAdapter : MediationRtbAdapter(), (InitResult) -> Unit {
     override fun getSDKVersion(): String = BideaseMobile.VERSION
     override fun getMinSDKVersion(): String = BuildConfig.VERSION_SDK

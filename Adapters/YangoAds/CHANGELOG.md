@@ -1,7 +1,10 @@
 ## Yango Ads Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:yango:8.6.0.0")
+implementation("com.cleveradssolutions:yango:8.6.0.1")
 ``` 
+
+### 8.6.0.1
+- Removed redundant consumer ProGuard rules.
 
 ### 8.6.0.0
 - Certified with Yango Ads - 8.6.0

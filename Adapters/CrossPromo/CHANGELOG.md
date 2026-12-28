@@ -1,7 +1,10 @@
 ## Cross Promo Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:cas-promo:4.7.1")
+implementation("com.cleveradssolutions:cas-promo:4.9.0")
 ```
+
+### 4.9.0
+- Compatibility improvements for CAS 4.9.0.
 
 ### 4.7.1
 - Improved load error detection.

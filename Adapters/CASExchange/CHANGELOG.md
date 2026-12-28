@@ -1,16 +1,26 @@
 ## CASExchange Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:cas-exchange:4.6.6")
+implementation("com.cleveradssolutions:cas-exchange:4.9.2")
 ```
 
-### 4.6.6
-
+### 4.9.2
+- Updated OM SDK to 1.6.14.
+- Fixed intent redirection in the in-app browser: `intent:` URLs can no longer target a specific component or selector.
+- Fixed a possible ANR and crash while preparing video ads.
+- Fixed missing click callbacks on custom end cards and duplicate click tracking in VAST ads.
+- Fixed endless retries of stalled video downloads and playback of incomplete files.
+- Fixed ad controls being overlapped by the navigation bar in landscape orientation.
+- Added consumer ProGuard rules.
 
 ### 4.9.1
 - Handle redirects on background
 
 ### 4.9.0
 - Certified with CAS Exchange - 4.9.0
+
+### 4.6.7
+- Fixed crash in video player `getVolume` when the player is already released.
+- Fixed intent redirection in the in-app browser: `intent:` URLs can no longer target a specific component or selector.
 
 ### 4.6.6
 - Migrated from `com.google.android.exoplayer:exoplayer-ui` to `androidx.media3:media3-exoplayer`.

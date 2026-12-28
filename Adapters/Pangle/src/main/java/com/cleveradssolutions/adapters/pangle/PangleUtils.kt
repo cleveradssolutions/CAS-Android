@@ -12,6 +12,8 @@ import com.cleveradssolutions.sdk.AdErrorCode
 import com.cleversolutions.ads.AdError
 
 private const val NOT_INITIALIZED = 10000
+private const val ADX_ID_NOT_ALLOW = 10006
+private const val UNKNOWN_ERROR = 10011
 private const val NO_FILL = 20001
 
 private const val CONTENT_TYPE = 40000
@@ -45,6 +47,9 @@ private const val INVALID_BID_PLACEMENT = 40034
 
 // Fake error for first session: Appid is not registered on pangle media platform (c40060)
 private const val APP_ID_NOT_REGISTERED = 40060
+
+internal fun isPangleFirstSessionError(code: Int): Boolean =
+    code == APP_ID_NOT_REGISTERED || code == ADX_ID_NOT_ALLOW || code == UNKNOWN_ERROR
 
 private const val SERVER_ERROR = 50001
 

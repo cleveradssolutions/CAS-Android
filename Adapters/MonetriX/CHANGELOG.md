@@ -1,7 +1,11 @@
 ## MonetriX Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:monetrix:1.4.0.6")
+implementation("com.cleveradssolutions:monetrix:1.4.0.9")
 ```
+
+### 1.4.0.9
+- Certified with Monetrix - 1.4.0.9
+- Declared the screen orientation features as optional so that devices supporting only one orientation are not filtered out on Google Play.
 
 ### 1.4.0.6
 - Certified with Monetrix - 1.4.0.6

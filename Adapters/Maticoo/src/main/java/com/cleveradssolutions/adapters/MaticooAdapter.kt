@@ -1,5 +1,6 @@
 package com.cleveradssolutions.adapters
 
+import androidx.annotation.RestrictTo
 import com.cleveradssolutions.adapters.maticoo.BuildConfig
 import com.cleveradssolutions.adapters.maticoo.MaticooBanner
 import com.cleveradssolutions.adapters.maticoo.MaticooInterstitialAd
@@ -27,6 +28,7 @@ import com.maticoo.sdk.core.MaticooAds
 import com.zmaticoo.sdk.base.common.ZMaticooAds
 import com.zmaticoo.sdk.flow.model.ComponentError
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class MaticooAdapter : MediationAdapterBase(), InitCallback {
     private val localExtras = mutableMapOf<String, Any>("source" to "cas.ai")
 

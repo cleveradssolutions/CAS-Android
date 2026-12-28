@@ -1,5 +1,6 @@
 package com.cleveradssolutions.adapters
 
+import androidx.annotation.RestrictTo
 import com.cleveradssolutions.adapters.bigo.BigoAppOpenLoader
 import com.cleveradssolutions.adapters.bigo.BigoBannerLoader
 import com.cleveradssolutions.adapters.bigo.BigoInterstitialLoader
@@ -29,6 +30,7 @@ import sg.bigo.ads.ConsentOptions
 import sg.bigo.ads.api.AdActivity
 import sg.bigo.ads.api.AdConfig
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class BigoAdapter : MediationRtbAdapter(), BigoAdSdk.InitListener {
     override fun getSDKVersion(): String = BigoAdSdk.getSDKVersionName()
     override fun getMinSDKVersion(): String? = BuildConfig.VERSION_SDK

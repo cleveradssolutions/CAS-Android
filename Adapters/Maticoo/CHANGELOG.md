@@ -1,7 +1,10 @@
 ## Maticoo Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:maticoo:2.0.7.2")
+implementation("com.cleveradssolutions:maticoo:2.0.7.3")
 ```
+
+### 2.0.7.3
+- Certified with Maticoo - 2.0.7.3
 
 ### 2.0.7.2
 - Certified with Maticoo - 2.0.7.2

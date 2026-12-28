@@ -1,7 +1,7 @@
 package com.cleveradssolutions.adapters.bigo
 
 import android.util.Log
-import com.cleveradssolutions.mediation.bidding.AuctionNoticeReason
+import com.cleveradssolutions.mediation.api.AuctionNoticeReason
 import com.cleveradssolutions.mediation.core.MediationAd
 import com.cleveradssolutions.mediation.core.MediationAdBase
 import com.cleveradssolutions.mediation.core.MediationAdBid

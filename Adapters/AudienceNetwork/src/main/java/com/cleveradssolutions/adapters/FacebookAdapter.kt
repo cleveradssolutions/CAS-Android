@@ -3,6 +3,7 @@ package com.cleveradssolutions.adapters
 import android.content.Context
 import android.util.Log
 import androidx.annotation.MainThread
+import androidx.annotation.RestrictTo
 import androidx.annotation.WorkerThread
 import com.cleveradssolutions.adapters.facebook.BuildConfig
 import com.cleveradssolutions.adapters.facebook.FacebookBannerAd
@@ -49,6 +50,7 @@ private const val pleaseReadDocsPage =
  */
 private const val DATA_PROCESSING = "FB_dp"
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class FacebookAdapter : MediationAdapterBase(), AudienceNetworkAds.InitListener {
     override fun getSDKVersion(): String =
         getConstValue(com.facebook.ads.BuildConfig::class.java, "VERSION_NAME")

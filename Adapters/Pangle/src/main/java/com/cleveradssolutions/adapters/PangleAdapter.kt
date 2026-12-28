@@ -1,5 +1,6 @@
 package com.cleveradssolutions.adapters
 
+import androidx.annotation.RestrictTo
 import com.bytedance.sdk.openadsdk.activity.single.TTLandingPageActivity
 import com.bytedance.sdk.openadsdk.api.PAGConstant.PAGPAConsentType
 import com.bytedance.sdk.openadsdk.api.banner.PAGBannerAd
@@ -52,7 +53,8 @@ import com.cleversolutions.ads.android.CAS
 // Bidding doc:
 // https://bytedance.sg.feishu.cn/docx/doxlgtas4E8VYyO4sl35B7MLyVf
 
-internal class PangleAdapter : MediationRtbAdapter(), PAGSdk.PAGInitCallback {
+@RestrictTo(RestrictTo.Scope.LIBRARY)
+class PangleAdapter : MediationRtbAdapter(), PAGSdk.PAGInitCallback {
     override fun getSDKVersion(): String = PAGSdk.getSDKVersion()
     override fun getMinSDKVersion(): String = com.bytedance.sdk.openadsdk.BuildConfig.VERSION_NAME
     override fun getAdapterVersion(): String = BuildConfig.VERSION

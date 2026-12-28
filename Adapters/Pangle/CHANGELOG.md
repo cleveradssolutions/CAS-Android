@@ -1,7 +1,12 @@
 ## Pangle Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:pangle:8.4.0.5")
+implementation("com.cleveradssolutions:pangle:8.5.0.3")
 ```
+
+### 8.5.0.3
+- Certified with Pangle - 8.5.0.3
+- Added retries for bidding signal collection when Pangle returns temporary errors in the first session.
+- Fixed R8 missing class warnings.
 
 ### 8.4.0.5
 - Certified with Pangle - 8.4.0.5

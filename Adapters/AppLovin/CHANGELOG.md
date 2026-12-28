@@ -1,7 +1,12 @@
 ## AppLovin Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:applovin:13.7.0.0")
+implementation("com.cleveradssolutions:applovin:13.7.1.0")
 ```
+
+### 13.7.1.0
+- Certified with AppLovin - 13.7.1
+- Declared the `android.hardware.wifi` feature as optional so that devices without Wi-Fi are not filtered out on Google Play.
+- Compatibility improvements for CAS 4.9.0.
 
 ### 13.7.0.0
 - Certified with AppLovin - 13.7.0

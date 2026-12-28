@@ -1,6 +1,7 @@
 package com.cleveradssolutions.adapters
 
 import android.annotation.SuppressLint
+import androidx.annotation.RestrictTo
 import com.blueseasx.sdk.AdActivity
 import com.blueseasx.sdk.BSXAdView
 import com.blueseasx.sdk.BlueseasxSDK
@@ -34,6 +35,7 @@ import com.cleveradssolutions.sdk.AdSourceId
 import com.cleversolutions.ads.AdError
 import com.cleversolutions.ads.android.CAS
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class BlueSeaAdapter : MediationRtbAdapter(), BlueseasxSDK.OnInitListener {
     private var mediationInfo = MediationInfo(
         "CAS",

@@ -1,7 +1,11 @@
 ## Bigo Ads Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:bigo:6.2.0.0")
+implementation("com.cleveradssolutions:bigo:6.3.0.0")
 ```
+
+### 6.3.0.0
+- Certified with Bigo Ads - 6.3.0
+- Declared the screen orientation features as optional so that devices supporting only one orientation are not filtered out on Google Play.
 
 ### 6.2.0.0
 - Certified with Bigo Ads - 6.2.0

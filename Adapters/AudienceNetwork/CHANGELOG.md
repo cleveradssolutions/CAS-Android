@@ -1,10 +1,11 @@
 ## Meta Audience Network Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:facebook:6.22.0.2")
+implementation("com.cleveradssolutions:facebook:6.22.1.0")
 ``` 
 
-### 6.22.0.2
-
+### 6.22.1.0
+- Certified with Audience Network - 6.22.1
+- Removed redundant consumer ProGuard rules.
 
 ### 6.22.0.1
 - Migrated native AdOptions rendering to Facebook's preferred position API using AdChoicesPlacement.

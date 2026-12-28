@@ -27,7 +27,8 @@ internal typealias OnBideaseAdBidResult = (BidResult) -> Unit
 internal typealias OnBideaseAdContentLoaded = () -> Unit
 
 internal fun String.getCASError(): AdError {
-    return if (startsWith("204"))
+    // no fill (cached 204 for placement type) (Code: 0)
+    return if (contains("204"))
         AdError.NO_FILL
     else if (this == "not loaded") AdError.NOT_READY
     else AdError(this)

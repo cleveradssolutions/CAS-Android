@@ -1,7 +1,10 @@
 ## Verve Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:verve:3.10.0.0")
+implementation("com.cleveradssolutions:verve:3.10.0.1")
 ```
+
+### 3.10.0.1
+- Optimized consumer ProGuard rules.
 
 ### 3.10.0.0
 - Certified with Verve - 3.10.0

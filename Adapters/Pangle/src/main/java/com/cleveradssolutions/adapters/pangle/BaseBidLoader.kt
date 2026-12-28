@@ -9,7 +9,7 @@ import com.bytedance.sdk.openadsdk.api.interstitial.PAGInterstitialAd
 import com.bytedance.sdk.openadsdk.api.nativeAd.PAGNativeAd
 import com.bytedance.sdk.openadsdk.api.open.PAGAppOpenAd
 import com.bytedance.sdk.openadsdk.api.reward.PAGRewardedAd
-import com.cleveradssolutions.mediation.bidding.AuctionNoticeReason
+import com.cleveradssolutions.mediation.api.AuctionNoticeReason
 import com.cleveradssolutions.mediation.core.MediationAd
 import com.cleveradssolutions.mediation.core.MediationAdBase
 import com.cleveradssolutions.mediation.core.MediationAdBid

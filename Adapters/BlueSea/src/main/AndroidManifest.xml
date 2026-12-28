@@ -1,4 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!-- BlueSea SDK declares activities with screenOrientation="portrait" and "landscape", which
+        imply required android.hardware.screen.portrait/landscape features. Declare them optional
+        so devices supporting only one orientation are not filtered out on Google Play. -->
+    <uses-feature android:name="android.hardware.screen.portrait" android:required="false" />
+    <uses-feature android:name="android.hardware.screen.landscape" android:required="false" />
 </manifest>

@@ -1,5 +1,6 @@
 package com.cleveradssolutions.adapters
 
+import androidx.annotation.RestrictTo
 import com.cleveradssolutions.adapters.yango.BuildConfig
 import com.cleveradssolutions.adapters.yango.YaAppOpenLoader
 import com.cleveradssolutions.adapters.yango.YaBannerAd
@@ -28,6 +29,7 @@ import com.yandex.mobile.ads.common.AdTheme
 import com.yandex.mobile.ads.common.AdapterIdentity
 import com.yandex.mobile.ads.common.YandexAds
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class YandexAdapter : MediationAdapterBase() {
     private var loaderAppOpen = YaAppOpenLoader()
     private var loaderInterstitial = YaInterstitialLoader()
@@ -40,8 +42,7 @@ class YandexAdapter : MediationAdapterBase() {
     override fun getActivityClass(): Class<*> = AdActivity::class.java
     override fun supportBidding(): Int = AdapterSupport.allFormats or
             AdapterSupport.iron or
-            AdapterSupport.cas or
-            AdapterSupport.max
+            AdapterSupport.cas
 
 
     override fun initAds(request: MediationInitAdRequest) {

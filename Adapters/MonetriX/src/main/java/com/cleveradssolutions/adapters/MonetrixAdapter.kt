@@ -1,5 +1,6 @@
 package com.cleveradssolutions.adapters
 
+import androidx.annotation.RestrictTo
 import com.cleveradssolutions.adapters.monetrix.BuildConfig
 import com.cleveradssolutions.adapters.monetrix.MXLoader
 import com.cleveradssolutions.internal.AdSizeId
@@ -35,6 +36,7 @@ import com.monetrix.adsdk.api.reward.RwdAdLoader
 
 // docs: https://docs.google.com/document/d/1vwvV9Fr-rv6SpFtbGHt3CzbVB_SjI88GgQwlnrXCAwo/edit?tab=t.avvqxj9bjp94
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class MonetrixAdapter : MediationRtbAdapter(), Monetrix.InitListener {
 
     override fun getSDKVersion(): String = Monetrix.getSDKVersionName()

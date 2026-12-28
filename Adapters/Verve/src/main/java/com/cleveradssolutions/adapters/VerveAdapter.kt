@@ -1,5 +1,6 @@
 package com.cleveradssolutions.adapters
 
+import androidx.annotation.RestrictTo
 import com.cleveradssolutions.adapters.verve.BuildConfig
 import com.cleveradssolutions.adapters.verve.VerveBannerAd
 import com.cleveradssolutions.adapters.verve.VerveInterstitialAd
@@ -25,6 +26,7 @@ import net.pubnative.lite.sdk.HyBid
 import net.pubnative.lite.sdk.interstitial.activity.HyBidInterstitialActivity
 import net.pubnative.lite.sdk.utils.Logger
 
+@RestrictTo(RestrictTo.Scope.LIBRARY)
 class VerveAdapter : MediationAdapterBase(), HyBid.InitialisationListener {
 
     override fun getSDKVersion(): String = HyBid.HYBID_VERSION

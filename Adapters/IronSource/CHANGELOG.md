@@ -1,7 +1,11 @@
 ## IronSource Android Mediation Adapter Changelog
 ```kotlin
-implementation("com.cleveradssolutions:ironsource:9.8.0.0")
+implementation("com.cleveradssolutions:ironsource:9.8.0.1")
 ```
+
+### 9.8.0.1
+- Compatibility improvements for CAS 4.9.0.
+- Optimized consumer ProGuard rules.
 
 ### 9.8.0.0
 - Certified with Iron Source - 9.8.0
